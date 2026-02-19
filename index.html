@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ক্যালেন্ডার প্রজেক্ট</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calendar">
+            <div class="calendar-header">
+                <button id="prevMonth">&lt;</button>
+                <h2 id="monthYear"></h2>
+                <button id="nextMonth">&gt;</button>
+            </div>
+            
+            <div class="weekdays">
+                <div>রবি</div>
+                <div>সোম</div>
+                <div>মঙ্গল</div>
+                <div>বুধ</div>
+                <div>বৃহস্পতি</div>
+                <div>শুক্র</div>
+                <div>শনি</div>
+            </div>
+            
+            <div class="calendar-days" id="calendarDays"></div>
+        </div>
+        
+        <div class="event-section">
+            <h3>ইভেন্ট যোগ করুন</h3>
+            <div class="event-form">
+                <input type="date" id="eventDate" class="event-input">
+                <input type="text" id="eventTitle" placeholder="ইভেন্টের শিরোনাম" class="event-input">
+                <textarea id="eventDescription" placeholder="ইভেন্টের বিবরণ" class="event-input"></textarea>
+                <button id="addEvent" class="event-btn">ইভেন্ট যোগ করুন</button>
+            </div>
+            
+            <div class="events-list" id="eventsList">
+                <h4>আজকের ইভেন্ট</h4>
+                <div id="todayEvents"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
